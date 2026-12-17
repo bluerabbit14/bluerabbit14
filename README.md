@@ -19,8 +19,6 @@
   <!-- Backend -->
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="60" alt=".NET" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="60" alt="Spring" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/springboot/spring-boot-original.svg" width="60" alt="Spring Boot" /> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="60" alt="Spring" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="60" alt="GraphQL" />
 
 
@@ -35,10 +33,3 @@
 
 - 💬 Ask me about: Java, Spring Boot, ASP.NET Core, GraphQL, Flutter, React, System Design, and Performance Optimization
 - 🦸🏻 I'm looking to collaborate on: Backend Engineering, .NET, Java/Spring Boot, GraphQL, and Cross-platform Mobile Projects
-
-<br/>
-<p align="center">
-  <!-- <a href="https://mentorcruise.com/mentor/moientajik/">
-    <img src="https://cdn.mentorcruise.com/img/banner/sky-mentoring-badge.svg" width="240" alt="MentorCruise">  </a> -->
-</p>  </a> -->
-</p>
