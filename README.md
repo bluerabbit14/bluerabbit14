@@ -29,7 +29,7 @@
   <!-- DevOps / Cloud -->
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="60" alt="GitHub Actions" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="60" alt="Docker" />
-  <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/96068301-8544-4b79-941c-b1ffc2688bf3" />
+  <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/96068301-8544-4b79-941c-b1ffc2688bf3" />
 </p>
 
 - 💬 Ask me about: Java, Spring Boot, ASP.NET Core, GraphQL, Flutter, React, System Design, and Performance Optimization
