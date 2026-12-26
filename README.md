@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Asif Abbas 👋</h1>
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/3e921e0b-3e52-4bb2-a79a-50d7f4476b63" /><h1 align="center">Hi there, I'm Asif Abbas 👋</h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/asifabbas14/" target="_blank">
@@ -27,8 +27,9 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60" alt="React" />
 
   <!-- DevOps / Cloud -->
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="60" alt="GitHub Actions" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="60" alt="GitHub Actions" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="60" alt="Docker" />
+  <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/96068301-8544-4b79-941c-b1ffc2688bf3" />
 </p>
 
 - 💬 Ask me about: Java, Spring Boot, ASP.NET Core, GraphQL, Flutter, React, System Design, and Performance Optimization
